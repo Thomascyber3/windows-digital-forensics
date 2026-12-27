@@ -178,4 +178,50 @@ These investigations strengthened my ability to examine Windows artifacts, ident
 
 ---
 
+## Supporting Lab Evidence
+
+The following screenshots provide supporting evidence
+from my completed UMGC digital forensic investigations
+within an authorized academic laboratory.
+
+### 1. USB Device Artifact Investigation — Autopsy
+
+Identified seven USB-related device records and
+examined device information and associated metadata.
+The records alone do not establish physical device
+usage or unauthorized data transfers.
+
+![USB Device Records](autopsy-usb-device-records.png)
+
+### 2. Deleted File Examination — Autopsy
+
+Identified 2,774 deleted file-system entries during
+the examination of the Windows forensic disk image.
+
+![Deleted File Entries](autopsy-deleted-file-entries.png)
+
+### 3. Unicode Memory Search — HxD
+
+Configured a UTF-16 little-endian text search to
+locate a known test phrase within running process memory.
+
+![Unicode Memory Search](hxd-unicode-search.png)
+
+### 4. Volatile Memory Recovery — HxD
+
+Successfully located the known test phrase within
+process memory, demonstrating practical volatile
+memory examination and hexadecimal analysis.
+
+![Volatile Memory Recovery](hxd-volatile-memory-recovery.png)
+
+---
+
+All screenshots are original evidence from completed
+academic laboratory exercises. Private user information
+and original forensic evidence files are not distributed
+through this repository.
+
+---
+
 These investigations were completed in authorized academic laboratory environments. Private evidence, source disk images, and personal information are not distributed through this repository.
